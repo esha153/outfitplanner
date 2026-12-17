@@ -3,13 +3,13 @@
 
     <application
         android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
+        android:icon
+    <activity
+        android:name=".MainActivity"="@mipmap/ic_launcher"
         android:label="Outfit Planner"
         android:supportsRtl="true"
         android:theme="@style/Theme.OutfitPlanner">
 
-        <activity
-            android:name=".MainActivity"
             android:exported="true">
 
             <intent-filter>
