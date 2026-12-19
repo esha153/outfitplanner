@@ -6,7 +6,7 @@
         android:icon
     <activity
         android:name=".MainActivity"="@mipmap/ic_launcher"
-        android:label="Outfit Planner"
+        android:label="Outfit Planner"cd C:\Users\shahab\AndroidStudioProjects\outfitplanner
         android:supportsRtl="true"
         android:theme="@style/Theme.OutfitPlanner">
 
