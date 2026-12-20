@@ -1,14 +1,15 @@
+
 package com.example.outfitplanner;
 
+import android.content.Intent;
 import android.os.Bundle;
-import android.widget.LinearLayout;
-import android.widget.Toast;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
-    LinearLayout btnWardrobe, btnPlanOutfit, btnSavedOutfits;
+    Button btnWardrobe, btnPlanOutfit, btnSavedOutfits;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,12 +21,12 @@ public class MainActivity extends AppCompatActivity {
         btnSavedOutfits = findViewById(R.id.btnSavedOutfits);
 
         btnWardrobe.setOnClickListener(v ->
-                Toast.makeText(this, "My Wardrobe", Toast.LENGTH_SHORT).show());
+                startActivity(new Intent(this, WardrobeActivity.class)));
 
         btnPlanOutfit.setOnClickListener(v ->
-                Toast.makeText(this, "Plan an Outfit", Toast.LENGTH_SHORT).show());
+                startActivity(new Intent(this, OutfitPlannerActivity.class)));
 
         btnSavedOutfits.setOnClickListener(v ->
-                Toast.makeText(this, "My Saved Outfits", Toast.LENGTH_SHORT).show());
+                startActivity(new Intent(this, SavedOutfitsActivity.class)));
     }
 }
